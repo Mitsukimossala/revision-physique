@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Révision Physique-Chimie : Radioactivité & Lunette</title>
+<style>
+:root{--bg:#0f1220;--card:#1a1f36;--acc:#6c8cff;--ok:#2ecc71;--ko:#ff5d5d;--tx:#eef1ff;--mu:#a9b1d6}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.45}
+header{position:sticky;top:0;background:#0f1220ee;backdrop-filter:blur(8px);padding:10px 12px;z-index:5;border-bottom:1px solid #2a3050}
+h1{font-size:18px;margin:0 0 8px}nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button{flex:1;border:0;border-radius:10px;padding:9px 6px;background:var(--card);color:var(--tx);font-weight:600;font-size:13px}
+nav button.on{background:var(--acc)}
+main{padding:12px;max-width:720px;margin:auto}section{display:none}section.on{display:block}
+.card{background:var(--card);border-radius:14px;padding:14px;margin-bottom:12px}
+h2{font-size:17px;margin:0 0 8px;color:#b9c7ff}h3{font-size:15px;margin:12px 0 4px}
+.f{background:#0b0e1a;border-left:3px solid var(--acc);padding:8px 10px;border-radius:8px;margin:6px 0;font-family:ui-monospace,Menlo,monospace;font-size:14px}
+.mu{color:var(--mu);font-size:14px}
+.q{margin-bottom:6px;font-weight:600}.opts button{display:block;width:100%;text-align:left;margin:6px 0;padding:10px;border-radius:10px;border:1px solid #2f3660;background:#12162a;color:var(--tx);font-size:15px}
+.opts button.ok{background:#173d2a;border-color:var(--ok)}.opts button.ko{background:#432020;border-color:var(--ko)}
+.ex{display:none;margin-top:8px;padding:10px;border-radius:10px;background:#0b0e1a;font-size:14px}
+.score{font-weight:700;text-align:center;font-size:16px}
+details{background:#12162a;border-radius:10px;padding:10px;margin-top:8px}summary{font-weight:700;color:#9fe0b4}
+svg{width:100%;height:auto;background:#0b0e1a;border-radius:10px}
+.btn{border:0;background:var(--acc);color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;width:100%;font-size:15px}
+</style></head><body>
+<header><h1>⚛️🔭 Éval Physique : Radioactivité + Lunette</h1>
+<nav><button data-s="fiche" class="on">Fiche</button><button data-s="quiz">Quiz</button><button data-s="exos">Exos</button><button data-s="pieges">Pièges</button></nav></header>
+<main>
+<section id="fiche" class="on">
+<div class="card"><h2>Chap 5 · Radioactivité</h2>
+<h3>Noyau</h3><div class="f">ᴬ_Z X : A = nucléons, Z = protons, N = A − Z neutrons</div>
+<div class="mu">Isotopes : même Z, A différent.</div>
+<h3>Désintégrations</h3>
+<div class="f">α : ᴬ_Z X → ᴬ⁻⁴_(Z−2) Y + ⁴₂He</div>
+<div class="f">β⁻ : ᴬ_Z X → ᴬ_(Z+1) Y + ⁰₋₁e (+ antineutrino)<br>(un neutron → proton)</div>
+<div class="f">β⁺ : ᴬ_Z X → ᴬ_(Z−1) Y + ⁰₊₁e (positon)<br>(un proton → neutron)</div>
+<div class="f">γ : noyau excité Y* → Y + γ (A et Z inchangés)</div>
+<h3>Lois de Soddy</h3><div class="f">Conservation du nombre de nucléons A<br>Conservation du nombre de charge Z</div>
+<h3>Décroissance</h3>
+<div class="f">dN/dt = −λN &nbsp;⇒&nbsp; N(t) = N₀·e^(−λt)</div>
+<div class="f">Activité : A = λN (en Bq = désintégrations/s)<br>A(t) = A₀·e^(−λt)</div>
+<div class="f">Demi-vie : t½ = ln2 / λ<br>Après n demi-vies : N = N₀ / 2ⁿ</div>
+<div class="f">Constante de temps : τ = 1/λ (à t = τ, il reste 37 %)</div>
+<h3>Datation</h3><div class="f">t = (1/λ)·ln(N₀/N) = (t½/ln2)·ln(A₀/A)</div>
+<div class="mu">Carbone 14 : t½ ≈ 5 730 ans. λ en s⁻¹ ou an⁻¹ : garde la même unité que t !</div>
+</div>
+<div class="card"><h2>Chap 6 · Lunette astronomique</h2>
+<div class="f">Objectif L1 : grande focale f'₁<br>Oculaire L2 : petite focale f'₂</div>
+<div class="f">Lunette AFOCALE : F'₁ = F₂<br>objet à l'infini → image à l'infini (œil sans fatigue)</div>
+<div class="f">Longueur L1L2 = f'₁ + f'₂</div>
+<div class="f">L1 donne A₁B₁ (image intermédiaire) dans son plan focal image F'₁</div>
+<div class="f">α ≈ tan α = A₁B₁ / f'₁<br>α' ≈ tan α' = A₁B₁ / f'₂</div>
+<div class="f">Grossissement : G = α'/α = f'₁/f'₂</div>
+<div class="f">Vergence : C = 1/f' (en δ, f' en m)</div>
+<h3>3 rayons utiles</h3>
+<div class="mu">① Rayon par le centre O : pas dévié.<br>② Rayon parallèle à l'axe : ressort par F'.<br>③ Rayon passant par F : ressort parallèle à l'axe.<br>Rayons parallèles entre eux → se coupent dans le plan focal image (utilise un rayon par O pour trouver le point).</div>
+<h3>Cercle oculaire</h3><div class="mu">Image de l'objectif par l'oculaire. Tout le faisceau qui sort passe par là : c'est là qu'on place l'œil. Il est juste après l'oculaire.</div>
+<svg viewBox="0 0 360 150"><line x1="10" y1="75" x2="350" y2="75" stroke="#556" /><line x1="60" y1="20" x2="60" y2="130" stroke="#6c8cff" stroke-width="3"/><text x="45" y="15" fill="#9ab" font-size="11">L1</text>
+<line x1="280" y1="40" x2="280" y2="110" stroke="#ffb86c" stroke-width="3"/><text x="270" y="35" fill="#9ab" font-size="11">L2</text>
+<circle cx="240" cy="75" r="3" fill="#ff5d5d"/><text x="210" y="92" fill="#f99" font-size="10">F'₁ = F₂</text>
+<line x1="10" y1="40" x2="60" y2="50" stroke="#2ecc71"/><line x1="10" y1="100" x2="60" y2="110" stroke="#2ecc71"/><line x1="10" y1="65" x2="60" y2="75" stroke="#2ecc71"/>
+<line x1="60" y1="75" x2="240" y2="111" stroke="#2ecc71"/><line x1="60" y1="50" x2="240" y2="111" stroke="#2ecc71"/><line x1="60" y1="110" x2="240" y2="111" stroke="#2ecc71"/>
+<line x1="240" y1="75" x2="240" y2="111" stroke="#fff" stroke-width="2"/><text x="244" y="125" fill="#fff" font-size="10">B₁</text>
+<line x1="240" y1="111" x2="280" y2="60" stroke="#2ecc71" stroke-dasharray="3"/><line x1="240" y1="111" x2="280" y2="95" stroke="#2ecc71" stroke-dasharray="3"/>
+<line x1="280" y1="60" x2="345" y2="-10" stroke="#2ecc71"/><line x1="280" y1="95" x2="345" y2="25" stroke="#2ecc71"/>
+<text x="290" y="140" fill="#9ab" font-size="10">sortie : faisceau parallèle (image à l'infini)</text></svg>
+<div class="mu">Schéma simplifié : le faisceau entre incliné de α, converge en B₁ dans le plan focal, puis ressort parallèle incliné de α' (plus grand).</div>
+</div></section>
+
+<section id="quiz"><div class="card score" id="sc">Score : 0 / 0</div><div id="qz"></div><button class="btn" onclick="buildQuiz()">🔁 Recommencer (ordre mélangé)</button></section>
+
+<section id="exos">
+<div class="card"><h2>Exo 1 · Iode 131</h2>
+L'iode 131 (t½ = 8,0 jours) a une activité A₀ = 4,0×10⁶ Bq.<br>a) Calcule λ en j⁻¹. b) Activité après 24 jours ? c) Au bout de combien de temps A = 5,0×10⁵ Bq ?
+<details><summary>Correction</summary>a) λ = ln2/t½ = 0,693/8,0 ≈ 8,7×10⁻² j⁻¹<br>b) 24 j = 3 demi-vies → A = A₀/2³ = 5,0×10⁵ Bq<br>c) A₀/A = 8 = 2³ → t = 3 t½ = 24 jours (ou t = ln(A₀/A)/λ = ln8/0,0866 ≈ 24 j)</details></div>
+<div class="card"><h2>Exo 2 · Datation au carbone 14</h2>
+Un os ancien a une activité en ¹⁴C égale à 25 % de celle d'un os actuel. t½ = 5 730 ans. Âge ?
+<details><summary>Correction</summary>A/A₀ = 0,25 = 1/4 = 1/2² → 2 demi-vies → t = 2×5 730 = 11 460 ans.<br>Formule : t = (t½/ln2)·ln(A₀/A) = (5730/0,693)·ln4 ≈ 11 460 ans.</details></div>
+<div class="card"><h2>Exo 3 · Équations</h2>
+Complète : a) ²³⁸₉₂U → ²³⁴₉₀Th + ? &nbsp; b) ¹⁴₆C → ? + ⁰₋₁e &nbsp; c) ³⁰₁₅P → ³⁰₁₄Si + ?
+<details><summary>Correction</summary>a) ⁴₂He (α) : 238 = 234+4 ; 92 = 90+2<br>b) ¹⁴₇N (β⁻) : 14 = 14+0 ; 6 = 7−1<br>c) ⁰₊₁e, positon (β⁺) : 15 = 14+1</details></div>
+<div class="card"><h2>Exo 4 · Lunette</h2>
+Objectif f'₁ = 90 cm, oculaire f'₂ = 2,0 cm. On vise un astre de diamètre apparent α = 9,0×10⁻³ rad.<br>a) Lunette afocale : distance L1L2 ? b) G ? c) α' ? d) Taille de A₁B₁ ?
+<details><summary>Correction</summary>a) L1L2 = f'₁ + f'₂ = 92 cm<br>b) G = f'₁/f'₂ = 90/2,0 = 45<br>c) α' = G·α = 45 × 9,0×10⁻³ ≈ 0,41 rad<br>d) A₁B₁ = f'₁·α = 0,90 × 9,0×10⁻³ = 8,1×10⁻³ m = 8,1 mm</details></div>
+<div class="card"><h2>Exo 5 · Vergence</h2>
+Un oculaire a une vergence de 50 δ et l'objectif 1,25 δ. Calcule G.
+<details><summary>Correction</summary>f'₂ = 1/50 = 0,020 m ; f'₁ = 1/1,25 = 0,80 m → G = 0,80/0,020 = 40 (ou G = C₂/C₁ = 50/1,25 = 40)</details></div>
+</section>
+
+<section id="pieges"><div class="card"><h2>⚠️ Pièges classiques</h2>
+<div class="mu">• β⁻ : Z augmente de 1 (pas diminue !). β⁺ : Z diminue de 1.<br>• γ ne change ni A ni Z.<br>• La demi-vie ne dépend PAS de la quantité initiale.<br>• Mêmes unités : si t½ en années, λ en an⁻¹ et t en années. Activité en Bq → λ en s⁻¹.<br>• Après 2 demi-vies il reste 1/4, pas 0 !<br>• G = f'₁/f'₂ (grande sur petite), toujours > 1.<br>• Afocale ⇔ F'₁ confondu avec F₂.<br>• Angles en radians, approximation tan α ≈ α.<br>• Le cercle oculaire est l'image de l'OBJECTIF par l'OCULAIRE.<br>• f' en mètres pour la vergence en dioptries.</div></div></section>
+</main>
+<script>
+const Q=[
+["Dans une désintégration β⁻, le noyau fils a :",["Z−1","Z+1","A−4","A+1"],1,"Un neutron devient proton : Z augmente de 1, A ne change pas."],
+["Dans une désintégration α, A et Z :",["A−4 et Z−2","A−2 et Z−4","A−4 et Z+2","inchangés"],0,"On perd un noyau d'hélium ⁴₂He."],
+["La particule émise en β⁺ est :",["un électron","un positon ⁰₊₁e","un noyau d'hélium","un photon"],1,"β⁺ : un proton devient neutron et émet un positon."],
+["Le rayonnement γ :",["change Z","change A","ne change ni A ni Z","change A et Z"],2,"C'est la désexcitation du noyau (photon)."],
+["Les lois de Soddy conservent :",["la masse et l'énergie","A et Z","N et Z","seulement Z"],1,"Nombre de nucléons A et nombre de charge Z."],
+["La loi de décroissance est :",["N = N₀·e^(λt)","N = N₀·e^(−λt)","N = N₀ − λt","N = λ/N₀"],1,"Solution de dN/dt = −λN."],
+["t½ vaut :",["λ·ln2","ln2/λ","1/λ","2/λ"],1,"N(t½) = N₀/2 ⇒ e^(−λt½) = 1/2 ⇒ t½ = ln2/λ."],
+["L'activité A d'un échantillon :",["A = N/λ","A = λN","A = λ/N","A = N·t½"],1,"A = −dN/dt = λN, en becquerels."],
+["Après 3 demi-vies, il reste :",["1/3","1/6","1/8","0"],2,"N₀/2³ = N₀/8."],
+["t½ = 10 ans, A₀ = 800 Bq. A après 30 ans ?",["400 Bq","200 Bq","100 Bq","267 Bq"],2,"30 ans = 3 demi-vies → 800/8 = 100 Bq."],
+["λ = 0,0693 j⁻¹. La demi-vie vaut :",["10 jours","0,1 jour","6,93 jours","1 jour"],0,"t½ = ln2/λ = 0,693/0,0693 = 10 j."],
+["Un échantillon garde 25 % de son activité ¹⁴C (t½ = 5 730 ans). Âge ?",["2 865 ans","5 730 ans","11 460 ans","22 920 ans"],2,"25 % = 1/4 = 2 demi-vies."],
+["Une lunette afocale vérifie :",["F₁ = F'₂","F'₁ = F₂","O₁ = F₂","f'₁ = f'₂"],1,"Le foyer image de l'objectif est confondu avec le foyer objet de l'oculaire."],
+["Le grossissement d'une lunette afocale :",["G = f'₂/f'₁","G = f'₁ × f'₂","G = f'₁/f'₂","G = f'₁ + f'₂"],2,"G = α'/α = f'₁/f'₂."],
+["f'₁ = 1,0 m et f'₂ = 2,5 cm. G = ?",["0,025","25","40","400"],2,"1,0 / 0,025 = 40."],
+["L'image donnée par une lunette afocale d'un objet à l'infini est :",["dans le plan de L2","à l'infini","sur L1","virtuelle et petite"],1,"C'est le principe afocal : l'œil n'accommode pas."],
+["L'image intermédiaire A₁B₁ se forme :",["dans le plan focal image de l'objectif","sur l'oculaire","au centre de l'objectif","à l'infini"],0,"Objet à l'infini → image dans le plan focal image F'₁."],
+["Un rayon passant par le centre optique d'une lentille :",["passe par F'","n'est pas dévié","ressort parallèle à l'axe","est réfléchi"],1,"Règle n°1 des constructions."],
+["Le cercle oculaire est :",["l'image de l'oculaire par l'objectif","l'image de l'objectif par l'oculaire","le foyer de l'oculaire","la lentille L2"],1,"C'est l'endroit où placer l'œil pour capter toute la lumière."],
+["Une lentille de vergence 20 δ a une focale de :",["20 cm","5,0 cm","2,0 cm","0,20 cm"],1,"f' = 1/C = 1/20 = 0,050 m = 5,0 cm."]
+];
+let good=0,done=0;
+function sh(a){return a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1])}
+function buildQuiz(){good=0;done=0;upd();const z=document.getElementById('qz');z.innerHTML='';
+sh(Q).forEach((q,i)=>{const c=document.createElement('div');c.className='card';
+c.innerHTML=`<div class="q">${i+1}. ${q[0]}</div><div class="opts"></div><div class="ex">${q[3]}</div>`;
+const o=c.querySelector('.opts');q[1].forEach((t,j)=>{const b=document.createElement('button');b.textContent=t;
+b.onclick=()=>{if(c.dataset.d)return;c.dataset.d=1;done++;if(j===q[2]){good++;b.classList.add('ok')}else{b.classList.add('ko');o.children[q[2]].classList.add('ok')}
+c.querySelector('.ex').style.display='block';upd()};o.appendChild(b)});z.appendChild(c)})}
+function upd(){document.getElementById('sc').textContent=`Score : ${good} / ${done} (sur ${Q.length})`}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button,section').forEach(e=>e.classList.remove('on'));b.classList.add('on');document.getElementById(b.dataset.s).classList.add('on');scrollTo(0,0)});
+buildQuiz();
+</script></body></html>
